@@ -9,6 +9,9 @@ function Home() {
 				<Link to="/search">
 					<button className={styles.navButton}>Search for a Part</button>
 				</Link>
+				<Link to="/print">
+					<button className={styles.navButton}>Print Inventory</button>
+				</Link>
 				<Link to="/resolutions">
 					<button className={styles.navButton}>Resolution Database</button>
 				</Link>
